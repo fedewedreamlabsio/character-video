@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finding AI Video Formats"
+  short_description: "Test new short-form formats cheaply before you pitch them"
+  default_prompt: "Use $finding-ai-video-formats to suggest short-form formats for my brand and prototype two of them from material I already have."

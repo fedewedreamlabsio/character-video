@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Previs to AI Video"
+  short_description: "Stage action in a grey 3D guide, then let a video model paint the look"
+  default_prompt: "Use $3d-previs-to-ai-video to plan a short character shot with believable action: find the riskiest shot, build the grey guide and write the prompt before any paid run."

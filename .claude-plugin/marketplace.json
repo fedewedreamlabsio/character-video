@@ -1,0 +1,15 @@
+{
+  "name": "character-video",
+  "description": "Starkslab's agent skills for short AI character films.",
+  "owner": {
+    "name": "Federico Jan",
+    "url": "https://starkslab.com"
+  },
+  "plugins": [
+    {
+      "name": "character-video",
+      "source": "./",
+      "description": "Three agent skills for short AI character films: 3D previs to AI video, editing AI microdramas, and finding AI video formats."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editing AI Microdramas"
+  short_description: "Cut AI takes with dialogue into a checked edit"
+  default_prompt: "Use $editing-ai-microdramas to cut my AI takes into a short dialogue scene, place each line on a moving mouth and run the frame-by-frame QA before I review it."

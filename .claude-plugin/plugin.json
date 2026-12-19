@@ -1,0 +1,12 @@
+{
+  "name": "character-video",
+  "version": "0.1.0",
+  "description": "Agent skills for short AI character films: stage the action in a grey 3D guide before you generate, cut AI takes with dialogue into a checked edit, and test new formats cheaply before you pitch them.",
+  "author": {
+    "name": "Federico Jan",
+    "url": "https://starkslab.com"
+  },
+  "homepage": "https://starkslab.com",
+  "license": "MIT",
+  "keywords": ["ai-video", "seedance", "wan", "three.js", "blender", "editing", "skills"]
+}
