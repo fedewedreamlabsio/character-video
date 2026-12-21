@@ -13,6 +13,12 @@ For product demos, launch videos and explainers, use the sister skill
 | [`editing-ai-microdramas`](skills/editing-ai-microdramas/SKILL.md) | You are cutting AI takes with dialogue into a microdrama, teaser, ad or episode in Tesseract. Covers lip sync, music, frame-by-frame QA and editing what you have before you generate more. |
 | [`finding-ai-video-formats`](skills/finding-ai-video-formats/SKILL.md) | You are exploring new short-form formats for a brand or client. Show small finished tests first, then pitch. |
 
+## Try a shot on paper
+
+Take a character reaching for a cup. Before generating a take, mark the frame where the fingers touch the handle and the frame where the cup leaves the table. Watch those frames in the rough 3D version. If the cup moves first, fix the timing there.
+
+Use the [staging checklist](skills/3d-previs-to-ai-video/reference/grey-guide-checks.md) before generation and the [frame review guide](skills/editing-ai-microdramas/reference/frame-qa.md) when you cut the result.
+
 ## Install in Claude Code
 
 ```
@@ -60,4 +66,4 @@ request, so if you run the same command again it picks up the same job instead o
 
 MIT. See [LICENSE](LICENSE).
 
-The write-up of this release is on [Starkslab](https://starkslab.com/tools/character-video).
+More field notes on agent tools and workflows at [Starkslab](https://starkslab.com/).
